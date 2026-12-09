@@ -29,4 +29,4 @@ Graph Theory · Linear Algebra · Probability · Statistical Modelling · Combin
 ## Currently
 Open to full-time roles in AI engineering, robotics software, and systems programming
 
-[LinkedIn](https://linkedin.com/in/emmanuel-okoduwa-software-engineer)
+[okoduwa.dev](https://okoduwa.dev) · [LinkedIn](https://linkedin.com/in/emmanuel-okoduwa-software-engineer)
