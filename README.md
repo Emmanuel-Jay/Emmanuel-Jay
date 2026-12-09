@@ -12,14 +12,14 @@ CS @ MacEwan University · Edmonton, AB
 Python · C++ · OpenCV · Flask · Tailscale · Arduino · [Write-up](https://okoduwa.dev/work/vector-rover/)
 
 **Kōnane Game AI — 1st Place, MacEwan AI Tournament**  
-Lazy SMP · Lock-free transposition table · Midgame depth 11–14 · 1.1–2.0M positions/sec  
-C++14 · pthreads · Bitboard representation · [Write-up and play it](https://okoduwa.dev/work/konane/)
+Lazy SMP · Lock-free transposition table · Median midgame depth 12 · 1.05–2.05M positions/sec  
+C++14 · pthreads · Bitboards · Engine author on a 4-person team · [Write-up and play it](https://okoduwa.dev/work/konane/)
 
 ---
 
 ## Stack
-Python · FastAPI · Java · Spring Boot · C++14 · Docker · REST APIs  
-Claude API · OpenAI API · Pandas · Scikit-learn · React · Linux
+**Used in the projects above:** C++14 · Python · pthreads · OpenCV · Flask · Arduino · Linux  
+**Also used in coursework and training:** Java · Spring Boot · FastAPI · REST APIs · Docker · React · Pandas · Scikit-learn · Claude API · OpenAI API
 
 ## Math
 Graph Theory · Linear Algebra · Probability · Statistical Modelling · Combinatorics
@@ -27,6 +27,6 @@ Graph Theory · Linear Algebra · Probability · Statistical Modelling · Combin
 ---
 
 ## Currently
-Open to full-time roles in AI engineering, robotics software, and systems programming
+Graduating June 2027 · Open to part-time roles now and new-grad roles from July 2027 in AI engineering, robotics software and systems programming
 
 [okoduwa.dev](https://okoduwa.dev) · [LinkedIn](https://linkedin.com/in/emmanuel-okoduwa-software-engineer)
