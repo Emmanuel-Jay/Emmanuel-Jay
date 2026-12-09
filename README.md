@@ -27,8 +27,6 @@ Graph Theory · Linear Algebra · Probability · Statistical Modelling · Combin
 ---
 
 ## Currently
-Freelancing in AI automation and backend development  
 Open to full-time roles in AI engineering, robotics software, and systems programming
 
-[LinkedIn](https://linkedin.com/in/emmanuel-okoduwa-software-engineer) · 
-[Fiverr](https://www.fiverr.com/users/emma_ehigie/) · [Upwork](https://www.upwork.com/freelancers/~012bcfb08cb1c19ee3)
+[LinkedIn](https://linkedin.com/in/emmanuel-okoduwa-software-engineer)
